@@ -1,12 +1,14 @@
-<img width="100%" alt="Crime Data Analysis" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0891b2,100:f59e0b&height=200&section=header&text=Crime%20Data%20Analysis&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Predicting%20outcomes%20%C2%B7%20Mapping%20hotspots&descSize=18&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Crime Data Analysis" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0891b2,100:f59e0b&height=200&section=header&text=Crime%20Data%20Analysis&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Predicting%20outcomes%20%C2%B7%20Mapping%20hotspots&descSize=18&descAlignY=55" />
 
 <div align="center">
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 <img alt="folium" src="https://img.shields.io/badge/folium-77B829?style=for-the-badge&logo=leaflet&logoColor=white" />
+</p>
 
 <p><i>Exploring San Francisco crime data, predicting outcomes and finding hotspots with machine learning.</i></p>
 
